@@ -1,0 +1,16 @@
+{
+  "name": "Fornari Films Co.",
+  "short_name": "Fornari Films",
+  "description": "Cinema, publicidade e produção audiovisual.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/logos/fornari-logo-vertical.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg"
+    }
+  ]
+}
